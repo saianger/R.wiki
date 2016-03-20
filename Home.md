@@ -8,3 +8,7 @@ library(magrittr)
                                     convs = sum(conversions),
                                     cost = sum(media_cost),
                                     cpm = ifelse(imps == 0,'N/A',cost*1000/imps))
+
+
+R number to currency format:
+paste("$",format(sales, big.mark=","),sep="")
